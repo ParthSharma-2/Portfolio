@@ -45,7 +45,7 @@ export function Footer() {
           </button>
 
           <a
-            href="/resume.pdf"
+            href="/Parth_Sharma_Master_AI_Systems.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1 rounded-full bg-[var(--accent-blue)] px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-[var(--accent-blue-hover)]"

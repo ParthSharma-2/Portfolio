@@ -58,7 +58,9 @@ export function FloatingNav() {
           </button>
 
           <a
-            href="#contact"
+            href="/Parth_Sharma_Master_AI_Systems.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
             className="rounded-full bg-[var(--accent-blue)] px-3.5 py-1.5 text-[12px] font-medium text-white transition-colors hover:bg-[var(--accent-blue-hover)]"
           >
             Resume (PDF)
